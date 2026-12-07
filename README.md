@@ -8,7 +8,7 @@ I developed practical skills in data preprocessing, model tuning, and visualizat
 
 These projects prepared me to make practical decisions about how to build and evaluate machine learning systems. I can start with a baseline, choose preprocessing steps that suit the data and model, tune with cross-validation, and use a held-out test set to check how well the model performs on unseen examples. I also learned to connect model errors to their consequences. For example, in a spam filter, blocking a legitimate message and letting a spam message through have different costs. Looking at both types of errors helps me explain the trade-off and choose a threshold that fits the application.
 
-AI Statement
+AI Statement <br>
 I used generative AI as a coding and learning assistant, including the integrated AI assistant in Google Colab for the decision tree project. It helped me draft Python code for classification workflows, cross-validation, hyperparameter searches, and visualizations. I also used it to troubleshoot notebook setup and training issues and to clarify concepts such as feature scaling, confusion matrices, and ensemble voting. For example, AI helped me understand why accuracy was about 90% in the MNIST binary classification exercise and how precision and recall provided a clearer picture of the model’s performance.
 
 
